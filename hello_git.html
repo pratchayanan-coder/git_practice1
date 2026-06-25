@@ -1,8 +1,70 @@
 <html>
-    <head>
-        <title>Hello Git</title>
-    </head>
-    <body>
-        <h1>Welcome to Github</h1>
-    </body>
+<head>
+    <title>Hello Git</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Tahoma, sans-serif;
+            background: linear-gradient(135deg,#0d1117,#161b22);
+            color:white;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .container{
+            text-align:center;
+            background: rgba(255,255,255,0.08);
+            padding:40px;
+            border-radius:20px;
+            backdrop-filter: blur(10px);
+            box-shadow:0 10px 30px rgba(0,0,0,0.4);
+            width:400px;
+        }
+
+        h1{
+            font-size:40px;
+            margin-bottom:15px;
+        }
+
+        p{
+            color:#c9d1d9;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            display:inline-block;
+            text-decoration:none;
+            background:#238636;
+            color:white;
+            padding:12px 25px;
+            border-radius:10px;
+            transition:0.3s;
+            font-weight:bold;
+        }
+
+        .btn:hover{
+            background:#2ea043;
+            transform:translateY(-3px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Welcome to GitHub</h1>
+        <p>Start your coding journey and manage your projects with GitHub.</p>
+
+        <a href="#" class="btn">Get Started</a>
+    </div>
+
+</body>
 </html>
